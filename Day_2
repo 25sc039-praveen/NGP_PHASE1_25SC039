@@ -69,3 +69,20 @@ class main
     }
    }
 }
+7.Check whether the No is Positive or Negative or Zero
+import java.util.*;
+class main
+{
+  
+   public static void main (String[] args) {
+    Scanner obj =new Scanner(System.in);
+    int a=obj.nextInt();
+    if(a>0){
+        System.out.println(a+" is a positive Number");
+    }else if(a<0){
+        System.out.println(a+" is a negative Number");
+    }else{
+        System.out.println(a+" is a zero Number");
+    }
+   }
+}
