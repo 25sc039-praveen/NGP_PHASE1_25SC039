@@ -16,3 +16,14 @@ class main
     System.out.print(a%10);
    }
 }
+3.Float and format specifier
+import java.util.*;
+class main
+{
+  
+   public static void main (String[] args) {
+    Scanner obj =new Scanner(System.in);
+    float a=obj.nextFloat();
+    System.out.printf("%.2f",a%10);
+   }
+}
