@@ -63,9 +63,9 @@ class main
     int a=obj.nextInt();
     int b=obj.nextInt();
     if(a>b){
-        System.out.println(a+" is greatest Number");
+        System.out.println(a+" is greater");
     }else{
-        System.out.println(b+" is a greatest Number");
+        System.out.println(b+" is  greater");
     }
    }
 }
@@ -78,11 +78,11 @@ class main
     Scanner obj =new Scanner(System.in);
     int a=obj.nextInt();
     if(a>0){
-        System.out.println(a+" is a positive Number");
+        System.out.println("Positive");
     }else if(a<0){
-        System.out.println(a+" is a negative Number");
+        System.out.println("negative");
     }else{
-        System.out.println(a+" is a zero Number");
+        System.out.println("zero");
     }
    }
 }
