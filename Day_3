@@ -119,3 +119,18 @@ class main
         System.out.println(f);
    }
 }
+7.multiplication
+import java.util.*;
+class main
+{
+  
+   public static void main (String[] args) {
+    Scanner obj =new Scanner(System.in);
+    int a=obj.nextInt();
+    int f=obj.nextInt();
+    
+    for(int i=1;i<=a;i++){
+        System.out.println(i+" x "+f+" = "+(i*f));
+    }
+   }
+}
