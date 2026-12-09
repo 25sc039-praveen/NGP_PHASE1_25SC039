@@ -134,3 +134,20 @@ class main
     }
    }
 }
+8.multiplication without operator
+import java.util.*;
+class main
+{
+  
+   public static void main (String[] args) {
+    Scanner obj =new Scanner(System.in);
+    int a=obj.nextInt();
+    int f=obj.nextInt();
+    int x =0;
+    
+    for(int i=1;i<=a;i++){
+        x += f;
+        System.out.println(i+" x "+f+" = "+x);
+    }
+   }
+}
