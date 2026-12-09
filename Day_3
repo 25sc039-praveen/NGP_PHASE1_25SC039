@@ -200,3 +200,22 @@ class main
         System.out.println(c);
    }
 }
+12.Times Occured
+import java.util.*;
+class main
+{
+  
+   public static void main (String[] args) {
+    Scanner obj =new Scanner(System.in);
+    int n=obj.nextInt();
+    int m=obj.nextInt();
+    int y=0, ans=0;
+    while(n !=0) {
+        m = (n%10);
+        if(y == m)
+           ans = ans+1;
+        n = n/10;
+    }
+        System.out.println(ans+" times Occured");
+   }
+}
