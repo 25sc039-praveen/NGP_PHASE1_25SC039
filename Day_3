@@ -167,3 +167,19 @@ class main
         System.out.println("No of digits :"+c);
    }
 }
+10.Sum of Digits
+import java.util.*;
+class main
+{
+  
+   public static void main (String[] args) {
+    Scanner obj =new Scanner(System.in);
+    int a=obj.nextInt();
+    int c=0, m=0;
+    while(a !=0) {
+        m = m +(a%10);
+        a = a/10;
+    }
+        System.out.println(m);
+   }
+}
