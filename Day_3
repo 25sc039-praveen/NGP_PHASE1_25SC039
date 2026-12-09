@@ -151,3 +151,19 @@ class main
     }
    }
 }
+9.To Count The digits
+import java.util.*;
+class main
+{
+  
+   public static void main (String[] args) {
+    Scanner obj =new Scanner(System.in);
+    int a=obj.nextInt();
+    int c=0, m=a;
+    while(a !=0) {
+        a = a / 10;
+        c +=1;
+    }
+        System.out.println(c+" digits");
+   }
+}
