@@ -83,5 +83,52 @@ class main
     System.out.println("Not a Perfect Number");
    }
  }
+5.Strong Number
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+   int n = sc.nextInt();
+   int m =n;
+   int c = 0;
+   while(m!=0){
+       int x = m%10;
+       int y=1;
+       for(int i =1;i<=x;i++){
+           y=y*i;
+       }
+       c+=y;
+       m/=10;
+   }
+   if(n==c){
+       System.out.print("Strong Number");
+   }
+   else
+   System.out.print("Not strong");
+}  
+}
+
+6.PALINDROME NUMBER
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc = new Scanner(System.in);
+   int n = sc.nextInt();
+   int m =n;
+   int c=0;
+   while(m!=0){
+       int x = m%10;
+       c=c*10 + x;
+       m/=10;
+   }
+   if(n==c){
+       System.out.print("Palindrome");
+   }
+   else
+   System.out.print("Not Palindrome");
+}  
+}
 
 
