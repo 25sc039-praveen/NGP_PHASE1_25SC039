@@ -314,3 +314,63 @@ public static void main(String[] args) {
     }
 }
 }
+14.LINEAR SEARCH IN ARRAY
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+    int n = sc.nextInt();
+    int arr[]=new int[n];
+    for(int i = 0;i<n;i++){
+        arr[i]=sc.nextInt();
+    }
+    int s=sc.nextInt();
+    int flag=0;
+    for(int i = 0;i<n;i++){
+       if(s==arr[i]){
+           flag+=1;
+           break;
+       }
+    }
+    if(flag==1)
+    System.out.print("ELEMENT FOUND");
+    else
+    System.out.print("NOT FOUND");
+}
+}
+
+15.SWAPPING ALTERNATE ELEMENTS
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+    int n = sc.nextInt();
+    int arr[]=new int[n];
+    for(int i = 0;i<n;i++){
+        arr[i]=sc.nextInt();
+    }
+    int i=0;
+    if(n%2==0){
+    while(i<n){
+        int temp=arr[i];
+        arr[i]=arr[i+1];
+        arr[i+1]=temp;
+        i+=2;
+      }
+    }
+    else{
+          while(i<n-1){
+        int temp=arr[i];
+        arr[i]=arr[i+1];
+        arr[i+1]=temp;
+        i+=2;
+    }
+   
+    }
+    for(int j = 0;j<n;j++){
+        System.out.print(arr[j]+" ");
+    }
+}
+}
