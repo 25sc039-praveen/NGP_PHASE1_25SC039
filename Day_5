@@ -47,3 +47,21 @@ o/p:5
   *  
  * * 
 *   *
+3.Numbers
+import java.util.*;
+class main
+{
+public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int n = sc.nextInt();
+    for(int row = 0 ; row <n;row++,System.out.println()){
+            for(int col = 0 ; col<n;col++){
+                if((row+col)%2==0)
+                System.out.print("0");
+                else
+                System.out.print("1");
+            }    
+     
+}
+}
+}
