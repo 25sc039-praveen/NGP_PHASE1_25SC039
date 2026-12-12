@@ -120,3 +120,27 @@ public static void main(String[] args) {
     } 
   }
 }
+7.Right Rotation in an array
+import java.util.*;
+class main
+{
+public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int n = sc.nextInt();
+    int arr[]=new int[n];
+    for (int i=0;i<n;i++){
+        arr[i]=sc.nextInt();
+    }
+    int m=sc.nextInt();
+    for (int i=0;i<m;i++){
+        int temp=arr[n-1];
+        for(int j=n-1;j>0;j--){
+            arr[j]=arr[j-1];
+        }
+        arr[0]=temp;
+    }
+    for (int i=0;i<n;i++){
+        System.out.print(arr[i]+" ");
+    } 
+  }
+}
