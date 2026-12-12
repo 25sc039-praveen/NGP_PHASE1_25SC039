@@ -12,6 +12,6 @@ public static void main(String[] args) {
         sum=sum+arr[i];
     }
     int s=(n*(n+1))/2;
-    System.out.println(s-sum);
+    System.out.println("Missing Number :"+(s-sum));
 }
 }
