@@ -15,3 +15,20 @@ public static void main(String[] args) {
     System.out.println("Missing Number :"+(s-sum));
 }
 }
+2.Single Element
+import java.util.*;
+class main
+{
+public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int n = sc.nextInt();
+    int arr[]=new int[n];
+    int ans=0;
+    for(int i=0;i<n;i++){
+        arr[i]=sc.nextInt();
+        ans=ans^arr[i];
+    }
+    System.out.print(ans);
+        
+    }
+}
