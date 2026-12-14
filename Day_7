@@ -136,3 +136,20 @@ public static void main(String[] args) {
     }
   }
 }
+10.Palindrome or not
+import java.util.*;
+class main
+{
+public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    String s=sc.nextLine();
+    String rev="";
+    for (char ch:s.toCharArray()){
+        rev=ch+rev;
+    }
+    if(s.equals(rev))
+    System.out.print("Palindrome");
+    else
+    System.out.print("Not Palindrome");
+  }
+}
