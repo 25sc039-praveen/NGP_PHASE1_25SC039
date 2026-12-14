@@ -85,3 +85,17 @@ public static void main(String[] args) {
     }
   }
 }
+7.Reverse a String
+import java.util.*;
+class main
+{
+public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    String s=sc.nextLine();
+    String rev="";
+    for (char ch:s.toCharArray()){
+        rev=ch+rev;
+    } 
+    System.out.println(rev);
+  }
+}
