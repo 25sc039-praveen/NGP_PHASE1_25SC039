@@ -1,0 +1,13 @@
+1.To count characters in a string
+import java.util.*;
+class main
+{
+public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    String s=sc.nextLine();
+    int c=0;
+    for (char ch:s.toCharArray())
+    c++;
+    System.out.print(c);
+  }
+}
