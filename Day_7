@@ -53,6 +53,6 @@ public static void main(String[] args) {
         if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u')
         c++;
     }
-    System.out.print(c);
+    System.out.print("Vowels Count :"+c);
   }
 }
