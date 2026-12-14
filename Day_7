@@ -11,3 +11,18 @@ public static void main(String[] args) {
     System.out.print(c);
   }
 }
+2.To count characters without space
+import java.util.*;
+class main
+{
+public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    String s=sc.nextLine();
+    int w=0;
+    for (char ch:s.toCharArray()){
+        if(ch==' ')
+        w++;
+    }
+    System.out.print("No of Words : "+(w+1));
+  }
+}
