@@ -41,3 +41,18 @@ public static void main(String[] args) {
     System.out.print("No of Words : "+(w+1));
   }
 }
+4.To Count the vowels
+import java.util.*;
+class main
+{
+public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    String s=sc.nextLine().trim();
+    int c=0;
+    for (char ch:s.toCharArray()){
+        if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u')
+        c++;
+    }
+    System.out.print(c);
+  }
+}
