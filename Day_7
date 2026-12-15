@@ -153,3 +153,50 @@ public static void main(String[] args) {
     System.out.print("Not Palindrome");
   }
 }
+11.APPEND 2 STRINGS:
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String  s = sc.nextLine();
+		String  t = sc.nextLine();
+		StringBuilder obj1= new StringBuilder(s);
+		obj1.append(t);
+		System.out.print(obj1);
+	}
+}
+
+12.DELETE USING RANGE:
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String  s = sc.nextLine();
+		int st=sc.nextInt();
+		int ed=sc.nextInt();
+		StringBuilder obj1= new StringBuilder(s);
+		obj1.delete(st,ed);
+		System.out.print(obj1);
+	}
+}
+output:
+hello
+0 2
+llo
+
+13.DELETE SPECIFIC CHARARCTER
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String  s = sc.nextLine();
+		int n=sc.nextInt();
+		StringBuilder obj1= new StringBuilder(s);
+		obj1.deleteCharAt(n);
+		System.out.print(obj1);
+	}
+}
+output:
+hello
+2
+helo
