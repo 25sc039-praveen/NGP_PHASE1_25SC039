@@ -1,4 +1,4 @@
-1.Binary Search Using Array
+1.Binary Search for Sorted Array
 import java.util.*;
 class main
 {
