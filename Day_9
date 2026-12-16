@@ -1,0 +1,32 @@
+1.DEFAULT CONSTRUCTOR
+class main
+{
+    int rollno;
+    String name;
+    main(){
+        System.out.print(rollno+" "+name);
+    }
+    public static void main(String[] args){
+        main obj=new main();
+        
+    }
+}
+2.PARAMETERIZED CONSTRUCTOR
+import java.util.*;
+class main
+{
+    int rollno;
+    String name;
+    main(int r,String n){
+        this.rollno=r;
+        this.name=n;
+        System.out.print(rollno+" "+name);
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int r=sc.nextInt();
+        String n=sc.nextLine();
+        main obj=new main(r,n);
+        
+    }
+}
