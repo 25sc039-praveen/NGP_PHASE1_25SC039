@@ -30,3 +30,30 @@ class main
         
     }
 }
+3.CONSTRUCTOR WITH DEFAULT VALUE IN DISPLAY METHOD
+import java.util.*;
+class main
+{
+    int rollno;
+    String name;
+    main(int r,String n){
+        this.rollno=r;
+        this.name=n;
+    }
+    main(main obj1){
+        obj1.rollno=28;
+        obj1.name="Sundar";
+    }
+    void display(){
+        System.out.println(rollno+" "+name);
+    }
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        int r=sc.nextInt();
+        String n=sc.nextLine();
+        main obj1=new main(r,n);
+        main obj2=new main(obj1);
+        obj1.display();
+        
+    }
+}
