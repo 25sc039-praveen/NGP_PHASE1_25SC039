@@ -1,4 +1,4 @@
-1.DIFFERENT TYPES OF PARAMETERS
+1.DIFFERENT NUMBERS OF PARAMETERS
 import java.util.*;
 class Main{
     void add(int a,int b){
@@ -17,5 +17,27 @@ class Main{
         int c=sc.nextInt();
         obj.add(a,b);
         obj.add(a,b,c);
+    }
+}
+2.DIFFERENT TYPES OF PARAMETERS
+import java.util.*;
+class Main{
+    void display(int a,float b){
+        System.out.println(a+" "+b);
+    }
+    
+    void display(double c,char d){
+        System.out.println(c+" "+d);
+    }
+    
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        Main obj=new Main();
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        double c=sc.nextDouble();
+        char d=sc.next().charAt(0);
+        obj.display(a,b);
+        obj.display(c,d);
     }
 }
