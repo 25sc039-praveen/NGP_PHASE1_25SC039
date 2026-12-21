@@ -557,3 +557,21 @@ class Main{
     System.out.println(st);
     }    
 }
+3.REMOVE(OBJ),ISEMPTY,SIZE AND CLEAR
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+    Scanner obj=new Scanner(System.in);
+    Stack<Integer> st = new Stack<>(); 
+    st.push(10); 
+    st.push(20); 
+    st.push(30);
+    st.pop();
+    st.add(40);
+    System.out.println(st.remove(Integer.valueOf(40)));
+    System.out.println(st.size());
+    System.out.println(st.isEmpty());
+    st.clear();
+    System.out.println(st);
+    }    
+}
