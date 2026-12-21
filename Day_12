@@ -223,7 +223,7 @@ Checks whether list is empty.
 obj.isEmpty();
 
 PROGRAM:
-1.ADD AND ADDFIRST
+1.ADD,ADDFIRST AND ADDLAST
 import java.util.*;
 class Main{
     public static void main(String[] args){
@@ -237,6 +237,80 @@ class Main{
         obj.add(10);
         obj.add(20);
         obj.addFirst(5);
+        obj.addLast(30);
         System.out.println(obj);
     }   
+}
+2.GET,GETFIRST AND GETLAST
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        LinkedList obj = new LinkedList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.addFirst(5);
+        obj.addLast(30);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+        System.out.println(obj.getFirst());
+        System.out.println(obj.getLast());
+    }   
+}
+3.SET FUNCTION
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        LinkedList obj = new LinkedList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.addFirst(5);
+        obj.addLast(30);
+        System.out.println(obj);
+        System.out.println(obj.get(3));
+        System.out.println(obj.set(1,100));
+        System.out.println(obj);
+    }    
+}
+4.REMOVE,REMOVEFIRST,REMOVELAST
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        LinkedList obj = new LinkedList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.remove();
+        obj.removeFirst();
+        obj.removeLast();
+        System.out.println(obj);
+    }    
+}
+5.CONTAINS,SIZE,CLEAR AND ISEMPTY
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        LinkedList obj = new LinkedList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        System.out.println(obj.contains(100));
+        System.out.println(obj.size());
+        obj.clear();
+        System.out.println(obj.isEmpty());
+        System.out.println(obj);
+    }    
 }
