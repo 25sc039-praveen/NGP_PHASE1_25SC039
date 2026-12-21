@@ -35,23 +35,67 @@ class Main{
         System.out.print(obj);
     }
 }
-4.GETTING ELEMENT
+4.ADDING AT SPECIFIC INDEX:
 import java.util.*;
-class Main{
-    public static void main(String[] args){
-        ArrayList obj = new ArrayList();
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
         Scanner sc=new Scanner(System.in);
-        int i,n;
-        n=sc.nextInt();
-        for(i=0;i<n;i++)
-        obj.add(sc.nextInt());
-        System.out.println(obj);
-        obj.add(1,50);
-        System.out.println(obj);
-        System.out.print(obj.get(3));
+       int n=sc.nextInt();
+       for(int i=0;i<n;i++) obj.add(sc.nextInt());
+       obj.add(2,33);  //adding at specific index
+        System.out.print(obj);
     }
 }
-5.contains
+
+5.USING GET():
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        Scanner sc=new Scanner(System.in);
+       int n=sc.nextInt();
+       for(int i=0;i<n;i++) obj.add(sc.nextInt());
+       obj.add(2,33);  
+        System.out.print(obj.get(1));
+    }
+}
+
+6.SET AND REMOVE():
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        Scanner sc=new Scanner(System.in);
+       int n=sc.nextInt();
+       for(int i=0;i<n;i++) obj.add(sc.nextInt());
+       obj.set(2,33);  //SET at specific index
+        System.out.println(obj);
+        obj.remove(2);
+        System.out.print(obj);
+    }
+}
+O/P:
+1 2 3 4
+[1, 2, 33, 4]
+[1, 2, 4]
+
+7.REMOVING ELEMENT AND LENGTH:
+import java.util.*;
+public class Main {
+    public static void main(String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        Scanner sc=new Scanner(System.in);
+       int n=sc.nextInt();
+       for(int i=0;i<n;i++) obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(20));
+        System.out.print(obj);
+        System.out.println(obj.size());
+    }
+}
+
+8.CONTAINS,ISEMPTY AND CLEAR
 import java.util.*;
 class Main{
     public static void main(String[] args){
@@ -61,20 +105,9 @@ class Main{
         n=sc.nextInt();
         for(i=0;i<n;i++)
         obj.add(sc.nextInt());
-        System.out.println(obj);
-        obj.add(1,50);
-        System.out.println(obj);
-        System.out.println(obj.get(3));
-        obj.set(1,100);
-        System.out.println(obj);
-        obj.remove(5);
-        System.out.println(obj);
-        obj.remove(Integer.valueOf(100));
-        System.out.println(obj);
-        System.out.println(obj.size());
-        System.out.println(obj.contains(10));
+        System.out.println(obj.contains(3));
         obj.clear();
-        System.out.println(obj);
         System.out.println(obj.isEmpty());
+        System.out.println(obj.size());
     }
 }
