@@ -221,3 +221,22 @@ obj.clear();
 14. isEmpty()
 Checks whether list is empty.
 obj.isEmpty();
+
+PROGRAM:
+1.ADD AND ADDFIRST
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        LinkedList obj = new LinkedList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.add(10);
+        obj.add(20);
+        obj.addFirst(5);
+        System.out.println(obj);
+    }   
+}
