@@ -424,7 +424,7 @@ class Shopping{
         dis=20;
         System.out.println("Discount: "+dis+"%");
     }
-    int d1=(total*(dis/100));
+    int d1=(total*dis/100);
     System.out.println("Discount Amount: "+d1);
     int t1=total-d1;
     System.out.println("Final Bill Amount: "+t1);
