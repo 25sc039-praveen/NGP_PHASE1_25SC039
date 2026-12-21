@@ -1,0 +1,13 @@
+1.COLLECTION OF ARRAYLIST:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        ArrayList sc = new ArrayList();
+        sc.add(10);
+        sc.add(20);
+        sc.add(3.5);
+        sc.add('a');
+        sc.add("hello");
+        System.out.print(sc);
+    }
+}
