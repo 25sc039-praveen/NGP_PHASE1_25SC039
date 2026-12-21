@@ -11,3 +11,16 @@ class Main{
         System.out.print(sc);
     }
 }
+2.TO GET INPUT FROM USER AND PRINT:
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        ArrayList obj = new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n=sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.next());
+        System.out.print(obj);
+    }
+}
