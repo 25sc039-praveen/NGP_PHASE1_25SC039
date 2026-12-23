@@ -127,3 +127,143 @@ class Main{
         d.gen1();
     }
 }
+5.ERROR :FINAL CLASS
+
+final class A{
+    void display(){
+        System.out.print("HI");
+    }
+}
+class B extends A{
+    void display(){
+        System.out.println("HELLO");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        B obj=new B();
+        obj.display();
+    }
+}
+
+ERROR:
+Main.java:6: error: cannot inherit from final A
+class B extends A{
+                ^
+1 error
+__________________________________________________________________________________________________________
+
+6.FINAL METHOD:
+class A{
+    final void display(){
+        System.out.print("HI");
+    }
+}
+class B extends A{
+    void display(){
+        System.out.println("HELLO");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        B obj=new B();
+        obj.display();
+    }
+}
+
+ERROR:
+Main.java:7: error: display() in B cannot override display() in A
+    void display(){
+         ^
+  overridden method is final
+1 error
+
+__________________________________________________________________________________________
+
+
+
+6.
+class A{
+     void display(){
+        System.out.print("HI");
+    }
+}
+class B extends A{
+    void display(){
+        System.out.println("HELLO");
+    }
+}
+class Main{
+    public static void main(String[]args){
+        final int f=3;
+        f=4;
+        B obj=new B();
+        obj.display();
+    }
+}
+
+ERROR:
+Main.java:14: error: cannot assign a value to final variable f
+        f=4;
+        ^
+1 error
+
+___________________________________________________________________________________
+
+
+7.
+class BankAccount {
+	private String accountHolder;
+	private double balance;
+	BankAccount(String accountHolder, double balance) {
+		this.accountHolder = accountHolder;
+		this.balance = balance;
+	}
+	public String getAccountHolder() {
+		return accountHolder;
+	}
+
+	public double getBalance() {
+		return balance;
+	}
+	public void deposit(double amount) {
+		if (amount > 0) {
+			balance = balance + amount;
+			System.out.println("Amount deposited successfully");
+		} else {
+			System.out.println("Invalid deposit amount");
+		}
+	}
+	public void withdraw(double amount) {
+		if (amount > 0 && amount <= balance) {
+			balance = balance - amount;
+			System.out.println("Amount withdrawn successfully");
+		} else {
+			System.out.println("Insufficient balance or invalid amount");
+		}
+	}
+}
+
+public class Main {
+	public static void main(String[] args) {
+
+		BankAccount b = new BankAccount("Priya", 5000);
+
+		System.out.println("Account Holder: " + b.getAccountHolder());
+		System.out.println("Initial Balance: " + b.getBalance());
+
+		b.deposit(2000);
+		b.withdraw(1000);
+
+		System.out.println("Final Balance: " + b.getBalance());
+	}
+}
+
+
+
+OUTPUT:
+Account Holder: Priya
+Initial Balance: 5000.0
+Amount deposited successfully
+Amount withdrawn successfully
+Final Balance: 6000.0
