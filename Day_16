@@ -249,3 +249,55 @@ class Main{
         m.display();
     }
 }
+6.ELEMENT FOUND OR NOT
+import java.util.*;
+class Node{
+    int data;
+    Node next;
+    Node(int d){
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main{
+    Node head,tail;
+    void insert(int d){
+        Node n=new Node(d);
+        if(head==null){
+            head=n;
+            tail=n;
+        }
+        else{
+            tail.next=n;
+            tail=n;
+        }
+    }
+    void display(int t){
+        Node temp=head;
+        if(temp==null){
+            System.out.print("LinkedList is empty.");
+            return;
+        }
+         int max=temp.data;
+         int f=0;
+        while(temp!=null){
+            if(temp.data==t){
+                System.out.println("Found!!!!");
+                f++;
+            }
+            temp=temp.next;
+        }
+        if (f==0) System.out.println("Not Found"); 
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int d=sc.nextInt();
+        Main m=new Main();
+        while(d!=-1){
+            m.insert(d);
+            d=sc.nextInt();
+        }
+        int t=sc.nextInt();
+        m.display(t);
+    }
+}
