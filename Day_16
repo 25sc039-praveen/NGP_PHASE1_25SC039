@@ -174,10 +174,11 @@ class Main{
     }
     void display(){
         Node temp=head;
-        int max=temp.data;
         if(temp==null){
             System.out.print("LinkedList is empty.");
+            return;
         }
+         int max=temp.data;
         while(temp!=null){
             if(temp.data>max){
                 max=temp.data;
