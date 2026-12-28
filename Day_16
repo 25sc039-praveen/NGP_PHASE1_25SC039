@@ -125,7 +125,6 @@ class Main{
         int g=0;
         if(temp==null){
             System.out.print("LinkedList is empty.");
-            return;
         }
         while(temp!=null){
             if(temp.data%2!=0){
@@ -178,7 +177,6 @@ class Main{
         int max=temp.data;
         if(temp==null){
             System.out.print("LinkedList is empty.");
-            return;
         }
         while(temp!=null){
             if(temp.data>max){
