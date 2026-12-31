@@ -33,3 +33,38 @@ public class Main
 		}
 	}
 }
+2.REVERSE A NUMBER
+import java.util.*;
+class Stack{
+    int top;
+    int arr[];
+    //int ci=0;
+    Stack(int size){
+        arr=new int[size];
+        top=-1;
+    }
+    void push(int c){
+        arr[++top]=c;
+    }
+    int[] pop(){
+        return arr;
+    }
+}
+public class Main
+{
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int st=sc.nextInt();
+		Stack s=new Stack(st);
+		int n=sc.nextInt();
+		while(n!=0){
+		    int dig=n%10;
+		    n=n/10;
+		    s.push(dig);
+		}
+		int ab[]=s.pop();
+		for(int b:ab){
+	    System.out.print(b);
+		}
+	}
+}
